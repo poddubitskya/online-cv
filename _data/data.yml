@@ -16,7 +16,7 @@ sidebar:
     website: leetcode.com/apadd/ #do not add http://
     linkedin: alex-paddubitski
     xing: 
-    github: 
+    github: poddubitskya
     telegram: # add your nickname without '@' sign
     gitlab:
     bitbucket:
@@ -30,7 +30,10 @@ sidebar:
       title: Languages
       info:
         - idiom: English
-          level: Professional
+          level: C2 (EFSET 82/100)
+
+        - idiom: Belarusian
+          level: Native
 
         - idiom: Russian
           level: Native
@@ -77,8 +80,8 @@ experiences:
         time: March, 2021 - Now
         company: Transperfect, Poland
         details: |
-          ##### Project: Segmenter
-          Solution for segmenting Automatic Speech Recognition (ASR) results into media subtitles and audio scripts
+          ##### Project: AI subtitling backend (MediaNEXT)
+          Service that turns Automatic Speech Recognition (ASR) output into media subtitles and audio scripts
           
           *.NET, Azure (WSS and HTTP API, OAuth, Azure Storage, Web Apps, App Insights, Dev Ops, etc).
           Remote team of 3, France*
