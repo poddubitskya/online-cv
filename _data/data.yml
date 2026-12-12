@@ -100,12 +100,16 @@ experiences:
           - backend development, design, maintenance and monitoring, etc. literally all the backend area is on me
           - the team highlighted by the company’s monthly merit recognition initiative for quick reaction to customer needs and development ahead of the department’s infrastructure
           - the team is participating in the next-gen standard development and early adoption collaborating with a global top media company
-      - role: Software Engineer
-        time: June, 2019 - March, 2021
-        company: EliNext, Belarus
+      - role: Senior Software Engineer
+        time: July, 2019 - February, 2021
+        company: Elinext, Belarus
         details: |
+          *Employer of record for TransPerfect in Belarus*
+
           ##### Project: StudioNEXT (Virtual Studio)
-          Started as a contractor, continued as fulltime employee in Transperfect
+          Cloud platform for remote dubbing and voiceover (TransPerfect MediaNEXT)
+          - joined before the first release: took over an undeployed backend prototype and brought it to production in Azure
+          - moved to TransPerfect directly in March 2021, continuing on the same product
       - role: Software Engineer / Team Leader
         time: 2011 - 2019
         company: Itransition, Belarus
