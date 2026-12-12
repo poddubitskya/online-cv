@@ -2,19 +2,26 @@
 
 # Site Settings
 title: Aliaksandr (Alex) Paddubitski, Senior Backend Engineer
-url: 'http://webjeda.com'
+url: 'https://poddubitskya.github.io'
 
 #change it according to your repository name
-# disabling since we are using a custom domain
-#baseurl: '/online-cv' 
+baseurl: '/online-cv'
 
-description: Aliaksandr (Alex) Paddubitski (Poddubitsky), Senior Backend Software Engineer, online CV, Azure, .NET, C#
+description: Aliaksandr (Alex) Paddubitski (Poddubitsky), Senior .NET/Azure backend engineer in Gdańsk, Poland. 15 years in localization, NLP-adjacent and media-processing systems.
+lang: en_US
+image: /assets/images/profile.png
+author: Aliaksandr Paddubitski
+
+# SEO plugins (both are supported by GitHub Pages)
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
 # Style will be applied only after restarting the build or serve. Just choose one of the options.
 theme_skin: blue # blue turquoise green berry orange ceramic
 chrome_mobile_color: #use hex colors (ex:#1976d2) or leave empty if you don't want a color for chrome mobile searchbar
 
 # Tracker
-analytics: UA-83979019-1
+analytics: # Universal Analytics (UA-) was shut down by Google; add GA4 here only if needed
 
 # Sass/SCSS
 sass:
