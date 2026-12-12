@@ -11,7 +11,7 @@ sidebar:
     # Sidebar links
     email: a.poddubitsky@gmail.com
     phone: 
-    timezone: Warsaw, Poland (CEST)
+    timezone: Gdańsk, Poland (CET/CEST)
     citizenship:
     website: leetcode.com/apadd/ #do not add http://
     linkedin: alex-paddubitski
@@ -36,7 +36,7 @@ sidebar:
           level: Native
 
         - idiom: Polish
-          level: Elementary
+          level: B1 (state certificate)
 
     interests:
       title: Interests
@@ -57,7 +57,7 @@ career-profile:
     title: Career Profile
     summary: |
       Highly autonomous problem solver with software engineering skills
-      - Senior .NET\Azure Software Engineer with 10+ years of enterprise experience.
+      - Senior .NET/Azure Software Engineer with 15 years of enterprise experience.
       - Basic Python 3 skills
       - Interested in NLP (Natural Language Processing) and DSA (Data Structures and Algorithms)
       - Comfortable with fully remote, distributed, English speaking teams.
@@ -117,20 +117,20 @@ experiences:
           
           *Azure Functions, Azure Storage, SMTP, multiple MT API connectors, adopting and
           implementing text comparison and analysis algorithms. Architecture adopted for
-          background daily\weekly execution, sharing production MT accounts and
-          distrubuting each test run in time not to affect much throttling limits.
+          background daily/weekly execution, sharing production MT accounts and
+          distributing each test run in time not to affect much throttling limits.
           Remote team (management), Spain*
           - Solo developer, implemented based on a demo piece of code from an internal conference
-          - CD\CI, development, maintenance and troubleshooting
+          - CI/CD, development, maintenance and troubleshooting
           
           ##### RnD team
-          Broad range of tasks using .NET\C#, python, Azure. Utilizing various NLP technics
+          Broad range of tasks using .NET/C#, python, Azure. Utilizing various NLP techniques
           starting from normalization (stemming, lemmatization), including but not limited to
           min-hash indexes, word embedding, tf-idf, n-gram based analysis for tasks like
-          language\domain detection.
+          language/domain detection.
           Remote team of 4, Spain
           - Developing automated QA methods for localization
-          - Batch processing company’s data for business questions (similar do data science tasks), using Azure Storage and Azure Batch capabilities
+          - Batch processing company’s data for business questions (similar to data science tasks), using Azure Storage and Azure Batch capabilities
           - Building text indexes for various analytical purposes
           - Other tasks related to mining, warehousing and batch processing textual data
           
@@ -153,13 +153,13 @@ experiences:
           
           *~5 years. Distributed team (USA, France, Belarus, India)
           of size varying from 10 to ~30 people. 
-          Started as a middle software engineer, quited as the Belarusian subteam teamlead role.
+          Started as a middle software engineer, left as the Belarusian sub-team lead.
           Scrum-like dev process*
           - General development and fixing bugs
           - Planning, time and complexity evaluation for the team’s scope
           - Working on system design solutions
           - Refactoring legacy code and help with refactoring plans for the team
-          - Constant SDLC practices refinement (QA automation assistance, GIT usage model, QA environments maintenance, CD\CI automation, quality control automation, etc.)
+          - Constant SDLC practices refinement (QA automation assistance, GIT usage model, QA environments maintenance, CI/CD automation, quality control automation, etc.)
           
           ##### Other activities (on-site, for Itransition)
           - Technical interviews for .NET Software Engineer positions
@@ -169,4 +169,4 @@ experiences:
           - Technical coordination experience for an internal project (the company’s employee management system)
 
 footer: >
-    Last updated: February 2024</br>
+    Last updated: December 2026</br>
