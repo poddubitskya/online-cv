@@ -76,9 +76,9 @@ education:
 experiences:
     title: Experiences
     info:
-      - role: Software Engineer
+      - role: Senior Software Engineer
         time: March, 2021 - Now
-        company: Transperfect, Poland
+        company: TransPerfect, Poland
         details: |
           ##### Project: AI subtitling backend (MediaNEXT)
           Service that turns Automatic Speech Recognition (ASR) output into media subtitles and audio scripts
