@@ -80,26 +80,32 @@ experiences:
         time: March, 2021 - Now
         company: TransPerfect, Poland
         details: |
+          ##### Project: StudioNEXT (MediaNEXT)
+          Cloud platform for dubbing and voiceover with live and AI voices, offline-capable desktop client (Electron)
+          
+          *.NET, Azure (App Service, SQL, Blob Storage, Key Vault, Application Insights / OpenTelemetry, DevOps), SignalR, OAuth.
+          Remote team, France*
+          - backend owner since before the first release (2019, via Elinext): architecture, development, operations
+          - sole backend developer until 2025; since then I design features, make technical decisions and review solutions for a second backend engineer
+          - integrations through the corporate OAuth server, including AI voice generation (external API) and the company media hub (2025)
+          - public API used by other company systems; extended to serve both standalone and cloud (media hub) modes
+          - project history with rollback to any previous state, designed into the data model from the start; monitoring and alerting with fast recovery
+          - migrated telemetry to OpenTelemetry: SDK, dashboards, custom metrics model
+          - the team highlighted by the company’s monthly merit recognition initiative for quick reaction to customer needs and development ahead of the department’s infrastructure
+          - the team is participating in the next-gen standard development and early adoption collaborating with a global top media company
+
           ##### Project: AI subtitling backend (MediaNEXT)
           Service that turns Automatic Speech Recognition (ASR) output into media subtitles and audio scripts
           
-          *.NET, Azure (WSS and HTTP API, OAuth, Azure Storage, Web Apps, App Insights, Dev Ops, etc).
-          Remote team of 3, France*
-          - the only backend developer in the team. Developed almost the whole product backend
-          - backend API development, design, maintenance and monitoring, etc. literally all the backend area is on me
-          - developing custom algorithms
+          *.NET/C# and Python (NLP libraries), Azure*
+          - sole owner of the backend: API, custom algorithms (incl. multi-dimensional dynamic programming), maintenance
           - collaboration with ML and NLP experts, integrating custom NLP models into product
+          - delivered a major feature (about 3 weeks) with spec-driven development and Claude
 
-          ##### Project: StudioNEXT (Virtual Studio)
-          Solution for collaborative video dubbing outside a professional studio with minimal tech skills and equipment
-          
-          *.NET, Azure (WSS and HTTP API, OAuth, SQL, Azure Storage, Web Apps, App
-          Insights, Key Vault, Dev Ops, etc). Cross-platform client app (Angular, electron)
-          Remote team of 3, France*
-          - the only backend developer in the team. Developed almost the whole product backend
-          - backend development, design, maintenance and monitoring, etc. literally all the backend area is on me
-          - the team highlighted by the company’s monthly merit recognition initiative for quick reaction to customer needs and development ahead of the department’s infrastructure
-          - the team is participating in the next-gen standard development and early adoption collaborating with a global top media company
+          ##### AI-assisted development
+          - introduced and maintain AI coding instructions for the backend codebases
+          - spec-driven development with Claude for features, documentation, DevOps and security tooling
+
       - role: Senior Software Engineer
         time: July, 2019 - February, 2021
         company: Elinext, Belarus
