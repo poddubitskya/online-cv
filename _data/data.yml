@@ -86,7 +86,7 @@ experiences:
           *.NET, Azure (App Service, SQL, Blob Storage, Key Vault, Application Insights / OpenTelemetry, DevOps), SignalR, OAuth.
           Remote team: France, Germany*
           - backend owner since before the first release (2019, via Elinext): architecture, development, operations
-          - sole backend developer until 2025; since then I design features, make technical decisions and review solutions for a second backend engineer
+          - sole backend developer until 2025; since then acting technical lead of a two-person backend team: I design features and hand them over for implementation, make the technical decisions and validate the other engineer's solutions
           - integrations through the corporate OAuth server, including AI voice generation (external API) and the company media hub (2025)
           - public API used by other company systems; extended to serve both standalone and cloud (media hub) modes
           - project history with rollback to any previous state, designed into the data model from the start; monitoring and alerting with fast recovery
