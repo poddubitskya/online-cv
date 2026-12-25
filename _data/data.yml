@@ -86,11 +86,11 @@ experiences:
           *.NET, Azure (App Service, SQL, Blob Storage, Key Vault, Application Insights / OpenTelemetry, DevOps), SignalR, OAuth.
           Remote team: France, Germany*
           - backend owner since before the first release (2019, via Elinext): architecture, development, operations
-          - sole backend developer until 2025; since then acting technical lead of a two-person backend team: I design features and hand them over for implementation, make the technical decisions and validate the other engineer's solutions
+          - sole backend developer until 2025; since then hands-on technical lead of a two-person backend team: onboarded the second engineer to independent ownership of several areas; we design larger features together, and I remain responsible for the overall technical direction
           - integrations through the corporate OAuth server, including AI voice generation (external API) and the company media hub (2025)
           - public API used by other company systems; extended to serve both standalone and cloud (media hub) modes
           - project history with rollback to any previous state, designed into the data model from the start; monitoring and alerting with fast recovery
-          - led the backend migration to OpenTelemetry as spec author and reviewer: set up an AI-assisted inventory of all telemetry customizations, decided per item between a direct port and a redesign, and turned it into a spec with required tests; the implementation was reworked to the spec after my reviews
+          - led the backend migration to OpenTelemetry as spec author and reviewer: set up an AI-assisted inventory of all telemetry customizations, decided per item between a direct port and a redesign, and turned it into a spec with required tests, followed by several rounds of code review
           - the team highlighted by the company’s monthly merit recognition initiative for quick reaction to customer needs and development ahead of the department’s infrastructure
           - the team is participating in the next-gen standard development and early adoption collaborating with a global top media company
 
