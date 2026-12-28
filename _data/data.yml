@@ -59,13 +59,12 @@ sidebar:
 career-profile:
     title: Career Profile
     summary: |
-      Highly autonomous problem solver with software engineering skills
-      - Senior .NET/Azure Software Engineer with 15 years of enterprise experience.
-      - Basic Python 3 skills
-      - Interested in NLP (Natural Language Processing) and DSA (Data Structures and Algorithms)
-      - Comfortable with fully remote, distributed, English speaking teams.
-      - Experienced in Localization (text and media, processes and technical aspects).
-      - My motto is “Good habits and team spirit”
+      Senior .NET/Azure backend engineer with 15 years of enterprise experience, mostly in localization and media technology.
+      - Took the backend of a cloud dubbing platform from an undeployed prototype to production and have owned it since 2019; now hands-on technical lead of a two-person backend team
+      - Experience with API design, integrations, data modeling, observability and custom algorithms, working alongside ML and NLP experts
+      - Use spec-driven development with Claude in daily work
+      - Comfortable in fully remote, distributed, English-speaking teams
+      - Open to hands-on technical lead roles
 education:
     title: Education
     info:
@@ -80,21 +79,22 @@ experiences:
         time: March, 2021 - Now
         company: TransPerfect, Poland
         details: |
-          ##### Project: StudioNEXT (MediaNEXT)
+          ##### Project: StudioNEXT (now Director, TransPerfect Media)
           Cloud platform for dubbing and voiceover with live and AI voices, offline-capable desktop client (Electron)
           
           *.NET, Azure (App Service, SQL, Blob Storage, Key Vault, Application Insights / OpenTelemetry, DevOps), SignalR, OAuth.
           Remote team: France, Germany*
           - backend owner since before the first release (2019, via Elinext): architecture, development, operations
           - sole backend developer until 2025; since then hands-on technical lead of a two-person backend team: onboarded the second engineer to independent ownership of several areas; we design larger features together, and I remain responsible for the overall technical direction
+          - made dashboard loading roughly 10x faster for the busiest users: found the slow queries in Application Insights and rewrote them
           - integrations through the corporate OAuth server, including AI voice generation (external API) and the company media hub (2025)
           - public API used by other company systems; extended to serve both standalone and cloud (media hub) modes
           - project history with rollback to any previous state, designed into the data model from the start; monitoring and alerting with fast recovery
           - led the backend migration to OpenTelemetry as spec author and reviewer: set up an AI-assisted inventory of all telemetry customizations, decided per item between a direct port and a redesign, and turned it into a spec with required tests, followed by several rounds of code review
           - the team highlighted by the company’s monthly merit recognition initiative for quick reaction to customer needs and development ahead of the department’s infrastructure
-          - the team is participating in the next-gen standard development and early adoption collaborating with a global top media company
+          - the team took part in the development and early adoption of a next-gen media localization standard led by a global top media company; the standard is now being rolled out in partner systems
 
-          ##### Project: AI subtitling backend (MediaNEXT)
+          ##### Project: AI subtitling backend (TransPerfect Media)
           Service that turns Automatic Speech Recognition (ASR) output into media subtitles and audio scripts
           
           *.NET/C# and Python (NLP libraries), Azure*
@@ -128,8 +128,8 @@ experiences:
           quality trends, used for feedback to Google, Bing, Amazon, DeepL and other MT
           providers*
           
-          *Azure Functions, Azure Storage, SMTP, multiple MT API connectors, adopting and
-          implementing text comparison and analysis algorithms. Architecture adopted for
+          *Serverless: Azure Functions, Azure Storage, SMTP, multiple MT API connectors, adopting and
+          implementing text comparison and analysis algorithms. Architecture adapted for
           background daily/weekly execution, sharing production MT accounts and
           distributing each test run in time not to affect much throttling limits.
           Remote team (management), Spain*
@@ -151,7 +151,7 @@ experiences:
           *Solution for automated text localization QA, integrated with user-facing systems
           Transformation of an old desktop tool to client-server architecture based on
           Windows services for running batch jobs, “greedy consumer” pattern + AMQP
-          (Rabbit), ASP.NET Web API and Basic monitoring Web Portal (ASP.NET MVC).
+          (RabbitMQ), ASP.NET Web API and Basic monitoring Web Portal (ASP.NET MVC).
           Remote team of 2-3, Spain*
           - Started as casual side resource to help with transformation and troubleshooting
           - Finalizing the transformation stage and becoming solo backend developer of the system
@@ -165,7 +165,7 @@ experiences:
           10+ years in prod, 1TB SQL DB, x2 load each year.*
           
           *~5 years. Distributed team (USA, France, Belarus, India)
-          of size varying from 10 to ~30 people. 
+          that grew from 8 to ~30 people, split into several sub-teams.
           Started as a middle software engineer, left as the Belarusian sub-team lead.
           Scrum-like dev process*
           - General development and fixing bugs
@@ -175,7 +175,7 @@ experiences:
           - Constant SDLC practices refinement (QA automation assistance, GIT usage model, QA environments maintenance, CI/CD automation, quality control automation, etc.)
           
           ##### Other activities (on-site, for Itransition)
-          - Technical interviews for .NET Software Engineer positions
+          - 50–100 technical interviews for .NET positions; trained new interviewers
           - Mentorship for junior team members
           - Knowledge sharing collaboration: organized and ran informal meetups for improving Algorithmic and Data Structure Skills
           - RFX and RFI processing for the company
